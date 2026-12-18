@@ -17,7 +17,7 @@ El sistema permite:
 ## Estructura del proyecto
 
 ```
-semana 4/
+Repositorio GitHub (Parcial-1-semana-4)
 ├── restaurante_app/
 │   ├── modelos/
 │   │   ├── producto.py      -> clase Producto
